@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "_id": "1764170810614",
+      "username": "TanushJain",
+      "email": "xyz@gmail.com",
+      "passwordHash": "$2a$10$vo5U/eI4lXGd0y1yN8aPae2hMZmqXhP2gLzQGtgJ.smf61nBPcngK",
+      "avatar": "",
+      "settings": {
+        "theme": "dark",
+        "customColor": "#3b82f6",
+        "widgetColor": "rgba(255, 255, 255, 0.05)",
+        "finnhubKey": ""
+      },
+      "createdAt": "2025-11-26T15:26:50.615Z"
+    },
+    {
+      "_id": "1764171064909",
+      "username": "vishal",
+      "email": "ram@gmail.com",
+      "passwordHash": "$2a$10$E/ausPrPdY/70fdRzaLYWeZ2RM7ybkjmN58h3wK86FsFCn6y17A8W",
+      "avatar": "",
+      "settings": {
+        "theme": "dark",
+        "customColor": "#3b82f6",
+        "widgetColor": "rgba(255, 255, 255, 0.05)",
+        "finnhubKey": ""
+      },
+      "createdAt": "2025-11-26T15:31:04.909Z"
+    }
+  ],
+  "todos": [],
+  "stocks": [],
+  "messages": [
+    {
+      "id": "m1764176564471",
+      "workspaceId": "dm1764176556853",
+      "senderName": "vishal",
+      "senderId": "1764171064909",
+      "time": "10:32 PM",
+      "type": "text",
+      "text": "hlo",
+      "url": null,
+      "reactions": {},
+      "isStarred": false,
+      "replyCount": 0,
+      "threadId": null,
+      "replyTo": null
+    },
+    {
+      "id": "m1764176574872",
+      "workspaceId": "dm1764176556853",
+      "senderName": "TanushJain",
+      "senderId": "1764170810614",
+      "time": "10:32 PM",
+      "type": "text",
+      "text": "hii",
+      "url": null,
+      "reactions": {},
+      "isStarred": false,
+      "replyCount": 0,
+      "threadId": null,
+      "replyTo": null
+    },
+    {
+      "id": "m1764176602859",
+      "workspaceId": "dm1764176556853",
+      "senderName": "TanushJain",
+      "senderId": "1764170810614",
+      "time": "10:33 PM",
+      "type": "text",
+      "text": "dinbasour",
+      "url": null,
+      "reactions": {},
+      "isStarred": false,
+      "replyCount": 0,
+      "threadId": null,
+      "replyTo": null
+    },
+    {
+      "id": "m1764176676152",
+      "workspaceId": "dm1764176556853",
+      "senderName": "vishal",
+      "senderId": "1764171064909",
+      "time": "10:34 PM",
+      "type": "text",
+      "text": "hlo",
+      "url": null,
+      "reactions": {},
+      "isStarred": false,
+      "replyCount": 0,
+      "threadId": null,
+      "replyTo": null
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "dm1764176556853",
+      "name": "TanushJain",
+      "type": "dm",
+      "avatar": "https://placehold.co/80x80/7C3AED/FFF?text=T",
+      "members": [
+        "1764171064909",
+        "1764170810614"
+      ],
+      "unreadCount": 0,
+      "createdAt": "2025-11-26T17:02:36.853Z"
+    }
+  ]
+}
